@@ -10,20 +10,6 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-/* ============================================================
-   CLOUD SYNC CONFIG  —  EDIT THESE TWO LINES
-   ------------------------------------------------------------
-   1. Create a free project at https://supabase.com
-   2. In the SQL Editor, run:
-        create table dashboard_data (
-          key text primary key,
-          value jsonb
-        );
-        alter table dashboard_data enable row level security;
-        create policy "anon all" on dashboard_data
-          for all using (true) with check (true);
-   3. Open  Settings → API  and paste your values below.
-   ============================================================ */
 const SUPABASE_URL      = 'https://sxwnqewxcogfrbexwzha.supabase.co';   // ← e.g. https://abcdefgh.supabase.co
 const SUPABASE_ANON_KEY = 'sb_publishable_B1Jl1pITfrxQckkAFYGRYg_0DJFU8TH'; // ← the "anon public" key from Settings → API
 
@@ -3176,12 +3162,12 @@ textarea.input{resize:vertical;min-height:70px;}
       <div class="home-hero-greeting" id="home-greeting">Assalamu Alaikum, Ferdaus.</div>
     </div>
     <div class="home-top-right">
-      <div class="year-progress-label" id="year-progress-label">0% of 2025 has passed.</div>
+      <div class="year-progress-label" id="year-progress-label" style="text-align:right">0% of 2025 has passed.</div>
       <div class="year-progress-track">
         <div class="year-progress-fill" id="year-progress-fill" style="width:0%"></div>
       </div>
       <div style="margin-top:10px">
-        <div class="year-progress-label" id="sem-progress-label-home" style="text-align:left">Semester Progress: 0%</div>
+        <div class="year-progress-label" id="sem-progress-label-home" style="text-align:right">Semester Progress: 0%</div>
         <div class="sem-progress-track">
           <div class="sem-progress-fill" id="sem-progress-fill-home" style="width:0%"></div>
         </div>
